@@ -4,7 +4,7 @@ Reusable animation assets and interactive learning materials for civil engineeri
 
 LearnMat is intended to help educators and AI assistants discover, understand,
 reuse, and improve engineering visuals. The long-term product is a public asset
-catalog hosted on Vercel, with category browsing, previews, downloads, and clear
+catalog hosted on Cloudflare, with category browsing, previews, downloads, and clear
 reuse instructions. Single-HTML learning materials are a primary target.
 
 LearnMat is **educational-first and 3D-first**. Curated assets should teach a meaningful
@@ -26,7 +26,7 @@ and a five-agent contribution scaffold. Each agent has reserved category paths,
 an eight-task queue, a bounded repair loop, and an isolated Git worktree. Start with
 [the five prompts](instructions/agents/README.md) and
 [the orchestration guide](docs/AGENT-ORCHESTRATION.md).
-The public asset gallery and Vercel deployment remain future work.
+The development viewer is hosted on Cloudflare Workers. See the hosting guide for build and release commands.
 
 The samples are **intake candidates**, not verified reusable components. They have
 not passed browser, accessibility, engineering, educational-design, or licensing
@@ -76,5 +76,4 @@ This development server is for local inspection of supplied code only.
 Extract to a temporary directory and compare with the current checkout. Preserve
 existing README, AGENTS, contribution rules, and application configuration where
 they carry current requirements; merge compatible sections instead of overwriting.
-No GitHub Actions workflows, framework dependencies, or deployment settings are
-included. The public website remains a future implementation step.
+The development viewer uses the dependency-free Python build and the Workers configuration in `wrangler.jsonc`.

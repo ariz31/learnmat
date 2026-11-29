@@ -115,7 +115,7 @@ folders; workers must not widen their allowed paths merely to update the ledger.
   security boundaries, or a severe regression with meaningful recurrence risk.
   Document why any automated test is necessary.
 - Do not add or trigger GitHub Actions workflows. Use local validation and, when
-  authorized, the project's Vercel build/deployment path.
+  authorized, the project's Cloudflare Workers build and deployment path.
 - Do not merge or publish based solely on an agent confidence score. Require the
   evidence listed in docs/QUALITY.md and authorization for the relevant operation.
 - Never commit tokens, private URLs, or credentials. Do not weaken access controls

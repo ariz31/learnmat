@@ -1,9 +1,8 @@
 # Public catalog and hosting specification
 
-This is a design specification for future Vercel implementation. No Vercel
-project, framework, build configuration, domain, or deployment is created here.
-At implementation time, check current official Vercel documentation and project
-settings before choosing output-directory, header, cache, or deployment options.
+The LearnMat development viewer runs on Cloudflare Workers. Run `python scripts/build_site.py` to validate the catalog and build `dist/`. Run `npx wrangler deploy` to publish that directory to the `learnmat` Worker. The viewer retains review and rights labels for the existing development inventory.
+
+The public reuse catalog follows the approval and delivery requirements below.
 
 ## Application requirements
 
@@ -20,11 +19,10 @@ source and internal review materials out of production output.
 2. Select approved assets, copy only declared distributables and required notices,
    and emit version-specific URLs with checksums.
 3. Build the gallery and check search, details, preview, download, and error states.
-4. Use an authorized Vercel preview build and inspect its actual result.
+4. Inspect an authorized Cloudflare Worker preview for the exact release commit.
 5. Publish through the authorized release process; record the source commit and URL.
 
-Do not add or trigger GitHub Actions. Do not label a local metadata check a
-successful Vercel build. Do not attach immutable caching to mutable catalog URLs.
+Use local validation and authorized Workers builds for release evidence. Mutable catalog URLs use revalidation.
 Use immutable versioned asset URLs and revalidate mutable discovery metadata.
 
 ## Interactive preview isolation
