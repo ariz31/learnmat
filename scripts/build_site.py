@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the dependency-free LearnMat catalog viewer for static/Vercel hosting."""
+"""Build the dependency-free LearnMat catalog viewer for static hosting."""
 
 from __future__ import annotations
 
@@ -69,7 +69,7 @@ def copy_file(source: Path, destination: Path) -> None:
 
 
 def copy_site_shell() -> None:
-    for name in ("index.html", "styles.css", "app.js", "favicon.svg"):
+    for name in ("index.html", "styles.css", "app.js", "favicon.svg", "_headers"):
         copy_file(safe_repo_file(f"site/{name}"), DIST / name)
     copy_file(safe_repo_file("shared/fit-camera.mjs"), DIST / "shared/fit-camera.mjs")
 

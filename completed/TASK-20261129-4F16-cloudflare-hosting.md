@@ -1,14 +1,14 @@
 ---
 id: TASK-20261129-4F16
 title: Migrate development viewer hosting to Cloudflare
-status: implementing
+status: completed
 priority: high
 created: 2026-11-29
-completed: null
+completed: 2026-11-29
 claimed_by: codex
 branch: task/TASK-20261129-4F16-cloudflare-hosting
-pr: pending
-coordination: isolated
+pr: 38
+coordination: shared
 block_reason: null
 write_scope:
   - wrangler.jsonc
@@ -52,3 +52,5 @@ The Vercel project is disabled, and the existing viewer build has been verified 
 ## Notes
 
 The development viewer keeps its existing review labels. The catalog build still requires a separate approval process for public reuse.
+
+Validation passed for the task ledger, all 34 metadata records, the generated 31-item development viewer, and the Wrangler dry run. The live viewer and catalog returned HTTP 200. The catalog returned the expected revalidation and MIME protection headers.
